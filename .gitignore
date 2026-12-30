@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# secrets
+.env
+*.key
+
+# real voter data and anything derived from it
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.json
+*.csv
+!results/*.csv
+details_*
+deviation_*
+full_*
+mismatches*
+resend_list.txt
+voter_final.csv
+voter_masked.csv
+crops/
+batch_preview/
+three_reader_out/
+out/
+archive_*/
+*.zip
+.venv*/
