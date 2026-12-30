@@ -234,7 +234,7 @@ __marimo__/
 *.jpeg
 *.json
 *.csv
-!results/*.csv
+!**/results/*.csv
 details_*
 deviation_*
 full_*
