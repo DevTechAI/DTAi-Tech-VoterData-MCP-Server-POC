@@ -1,0 +1,62 @@
+serial_number,run_tag,timestamp,status,model,elector_name,relative_name,house_number,age,gender,prompt_tokens,completion_tokens,total_tokens,cost_usd,latency_s,attempts
+61,stage2_one,2026-12-30 02:37:13,ok,deepseek/deepseek-v4.1-flash,Sirisha Totabalija,Madhu,14-6-23/6 D8/6,49,Female,294,57,351,2.838e-05,1.89,1
+61,stage2_all,2026-12-30 02:37:28,ok,deepseek/deepseek-v4.1-flash,Sirisha Totabalija,Madhu,14-6-23/6 D8/6,49,Female,294,50,344,1.8508e-05,1.45,1
+62,stage2_all,2026-12-30 02:37:30,ok,deepseek/deepseek-v4.1-flash,Rithwik Totabalija,Madhu Thotabaliga,14-6-23/6 D8/6,22,Male,270,62,332,6.216e-05,1.98,1
+63,stage2_all,2026-12-30 02:37:32,ok,deepseek/deepseek-v4.1-flash,ANAND KRISHNA SWAMY,R KRISHNASWAMY R,14-6-24,52,Male,270,53,323,6.632e-05,1.81,1
+64,stage2_all,2026-12-30 02:37:33,ok,deepseek/deepseek-v4.1-flash,R BOOMA RAGHUNADHAN,ANAND R,14-6-24,46,Female,270,56,326,5.928e-05,1.54,1
+65,stage2_all,2026-12-30 02:37:34,ok,deepseek/deepseek-v4.1-flash,VIJAYA KUMARI PERICHERLA,GOPALA KRISHNAM RAJU PERICHERLA,14-6-24/1,58,Female,294,69,363,7.893e-05,1.35,1
+66,stage2_all,2026-12-30 02:37:36,ok,deepseek/deepseek-v4.1-flash,SRINIVAS PULLAIAH SIMHADRI,SUGUNESHWARRAO SIMHADRI,14-6-24/2,58,Male,270,64,334,0.0001578,1.29,1
+67,stage2_all,2026-12-30 02:37:38,ok,deepseek/deepseek-v4.1-flash,LEEL MANI SIMHADRI,SHREENIVAS PULLAIAH SIMHADRI,14-6-24/2,56,Female,588,75,663,0.00012741800000000002,2.54,2
+68,stage2_all,2026-12-30 02:37:39,ok,deepseek/deepseek-v4.1-flash,SAI MRUDULA ADATRAO,SREERANGANADHRAO ADATRAO,14-6-25/5,37,Female,270,52,322,4.302e-05,1.13,1
+69,stage2_all,2026-12-30 02:37:41,ok,deepseek/deepseek-v4.1-flash,GANESH VISWANATH RUDRAPAKA,SATYA SIVA PRASAD RUDRAPAKA,14-6-26/1/1,45,Male,294,71,365,8.011e-05,1.2,1
+70,stage2_all,2026-12-30 02:37:42,ok,deepseek/deepseek-v4.1-flash,Naga Vasudha Rudrapaka,GANESH VISWANADH RUDRAPAKA,14-6-26/1/1,43,Female,270,52,322,4.302e-05,1.06,1
+71,stage2_all,2026-12-30 02:37:46,ok,deepseek/deepseek-v4.1-flash,MRADULA AAREYPALLI,VENKATESWAR R AAREYPALLI,14-6-26/3,38,Female,564,66,630,0.00010755,4.32,2
+72,stage2_all,2026-12-30 02:37:47,ok,deepseek/deepseek-v4.1-flash,NAAG VENKATA AANAND MADHIRA,RAMALINGESWARA R MADHIRA,14-6-26/5,41,Male,270,61,331,6.168e-05,1.43,1
+73,stage2_all,2026-12-30 02:37:51,ok,deepseek/deepseek-v4.1-flash,N V V ANJANI MADHIRA,RAMALINGESWARA SARMA MADHIRA,14-6-26/5,40,Female,270,59,329,6.258e-05,3.06,1
+74,stage2_all,2026-12-30 02:37:53,ok,deepseek/deepseek-v4.1-flash,RAMA KOTESWARA RAO GUDIVAKA,VEERARAGHAVAIAH GUDIVAKA,14-6-27/1,51,Male,588,74,662,0.00012009999999999999,2.38,2
+75,stage2_all,2026-12-30 02:37:54,ok,deepseek/deepseek-v4.1-flash,SAILAJA VURUBINDI,rama koteswara Rao gudivaka,14-6-27/1,50,Female,270,49,319,4.194e-05,1.31,1
+76,stage2_all,2026-12-30 02:37:56,ok,deepseek/deepseek-v4.1-flash,Rambabu katada,Sai sri durga katada,14-6-27/2,51,Male,294,59,353,9.421e-05,1.57,1
+77,stage2_all,2026-12-30 02:37:59,ok,deepseek/deepseek-v4.1-flash,EN ES DI UMESH SRIPOTAMSETI,NUKANDORA SRIPOTAMSETI,14-6-27/5,35,Male,564,59,623,7.99552e-05,3.42,2
+78,stage2_all,2026-12-30 02:38:01,ok,deepseek/deepseek-v4.1-flash,VIRA RAGHAVENDRA RAO VADDIPARTI,VEERRAJU VADDIPARTI,14-6-28,60,Male,294,61,355,2.934e-05,2.05,1
+79,stage2_all,2026-12-30 02:38:04,ok,deepseek/deepseek-v4.1-flash,VIJAY SURAJ VADDIPARTHI,VEERA RAGHAVENDRA RAO VADDIPARTHI,14-6-28,32,Male,564,72,636,0.00010946199999999999,3.1,2
+80,stage2_all,2026-12-30 02:38:06,ok,deepseek/deepseek-v4.1-flash,DEVI MANUKONDA,JAGADEESH CHANDRA PRADEEP MANUKONDA,14-6-28/1,31,Female,270,50,320,3.66552e-05,1.32,1
+81,stage2_all,2026-12-30 02:38:08,ok,deepseek/deepseek-v4.1-flash,BALA TRIPURA SUNDRI VADDIPARTI,VIRA RAGVENDRARAO VADDIPARTI,14-6-28/2,57,Female,294,72,366,3.198e-05,1.86,1
+82,stage2_all,2026-12-30 02:38:09,ok,deepseek/deepseek-v4.1-flash,GHATRAJU SEKHAR,BAPOOJI GHATRAJU,14-6-28/2,41,Male,270,45,315,3.48552e-05,1.05,1
+83,stage2_all,2026-12-30 02:38:11,ok,deepseek/deepseek-v4.1-flash,VINAY SHASHANK VADDIPARTI,VEERA RAGVENDRAO VADDIPARTI,14-6-28/2,35,Male,270,70,340,6.981e-05,2.27,1
+84,stage2_all,2026-12-30 02:38:12,ok,deepseek/deepseek-v4.1-flash,V L N PRASAD TIRDALA,NANGALU THIRDALA,14-6-28/4,61,Male,270,54,324,5.832e-05,1.46,1
+85,stage2_all,2026-12-30 02:38:13,ok,deepseek/deepseek-v4.1-flash,RADHA RAMLAKSHMI THIRDALA,V L N PRASAD THIRDALA,14-6-28/4,52,Female,293,59,352,0.000119025,0.99,1
+86,stage2_all,2026-12-30 02:38:15,ok,deepseek/deepseek-v4.1-flash,RAMA KRISHNA RAO CHINTALA,VISHNU MURTHY CHINTALA,14-6-29,55,Male,294,64,358,2.8012e-05,1.57,1
+87,stage2_all,2026-12-30 02:38:17,ok,deepseek/deepseek-v4.1-flash,VENKATA SHIVA JYOTHI CHINTALA,RAMA KRISHNA RAO CHINTALA,14-6-29,51,Female,270,59,329,9.387e-05,1.74,1
+88,stage2_all,2026-12-30 02:38:18,ok,deepseek/deepseek-v4.1-flash,MANGA VARLAKSHMI MALLIDI,SUBBAREDDI MALLIDI,14-6-29/4,35,Female,270,59,329,9.159e-05,1.48,1
+89,stage2_all,2026-12-30 02:38:21,ok,deepseek/deepseek-v4.1-flash,SUJHATA MORSU,RAVINDRANADH,14-6-30,50,Female,588,64,652,4.0664e-05,3.16,2
+90,stage2_all,2026-12-30 02:38:23,ok,deepseek/deepseek-v4.1-flash,RAVINDRANATH MORSU,NARSIMHALU MORSU,14-6-30/2/3,58,Male,270,56,326,8.961e-05,1.54,1
+91,stage2_all,2026-12-30 02:38:25,ok,deepseek/deepseek-v4.1-flash,Meghana Lankireddy,Srinivasulu Lankireddy,"14-6-49/1/1, Quarter No. B6/5",22,Female,294,71,365,2.9692e-05,1.57,1
+92,stage2_all,2026-12-30 02:38:27,ok,deepseek/deepseek-v4.1-flash,NAGAMMA BADUGU,NAGESWARARAO BADUGU,14-6-75/1,70,Female,588,73,661,9.95478e-05,2.8,2
+93,stage2_all,2026-12-30 02:38:29,ok,deepseek/deepseek-v4.1-flash,Peddireddy Sarika,Peddireddy Veerababu,"14-6-77/c, Opp APPM Paper Mil",28,Female,270,58,328,4.1778e-05,1.79,1
+94,stage2_all,2026-12-30 02:38:31,ok,deepseek/deepseek-v4.1-flash,VEERABABU PEDDIREDDI,SATYARAO,"14-6-77/C, Opposite A P Paper",34,Male,294,64,358,2.8012e-05,2.18,1
+95,stage2_all,2026-12-30 02:38:33,ok,deepseek/deepseek-v4.1-flash,Lohitha Vijaya Randhi,Papaji Rao Randhi,14-6-78/1/a,23,Female,294,59,353,2.886e-05,1.66,1
+96,stage2_all,2026-12-30 02:38:35,ok,deepseek/deepseek-v4.1-flash,Lakshmi Bhai Kshathri,Seetha Ram Singh Kshathri,14-6-81,81,Female,270,63,333,6.561e-05,1.83,1
+97,stage2_all,2026-12-30 02:38:38,ok,deepseek/deepseek-v4.1-flash,MADHA MOHAN BUDDIGA,RAMU BUDDIGA,14-6-82,43,Male,564,70,634,0.00010510000000000001,3.07,2
+98,stage2_all,2026-12-30 02:38:39,ok,deepseek/deepseek-v4.1-flash,SANTOSH KUMAR BUDDIGA,VEENU GOPAL BUDDIGA,14-6-82,35,Male,294,58,352,7.244e-05,1.12,1
+99,stage2_all,2026-12-30 02:38:40,ok,deepseek/deepseek-v4.1-flash,yogitha tumma,eswar narayana tumma,14-6-83/1,23,Female,270,50,320,0.000141,1.26,1
+100,stage2_all,2026-12-30 02:38:41,ok,deepseek/deepseek-v4.1-flash,deepthi tumma,eswar narayana tumma,14-6-83/1,21,Female,270,41,311,3.34152e-05,1.06,1
+101,stage2_all,2026-12-30 02:38:43,ok,deepseek/deepseek-v4.1-flash,SURESH kusumala,sitharamayya,14-125/10,52,Male,270,56,326,9.198e-05,1.36,1
+102,stage2_all,2026-12-30 02:38:45,ok,deepseek/deepseek-v4.1-flash,SRI NAGA SUDHEER SIKHAKOLLI,PRASAD SIKHAKOLLI,14-125/23E,25,Male,270,61,331,6.441e-05,1.93,1
+103,stage2_all,2026-12-30 02:38:46,ok,deepseek/deepseek-v4.1-flash,PARVATHI DEVI GOLLAPALLI,VENKATA RAMAKRISHNARAO GOLLAPALLI,"14-125/23E,SAI TOWERS,",68,Female,270,71,341,0.0001662,1.41,1
+104,stage2_all,2026-12-30 02:38:47,ok,deepseek/deepseek-v4.1-flash,VEERA VENKATA SEETHARAMASWAMY GOLLAPALLI,VENKATA RAMAKRISHNARAO GOLLAPALLI,"14-125/23E, SAI TOWERS",27,Male,294,78,372,8.424e-05,1.28,1
+105,stage2_all,2026-12-30 02:38:51,ok,deepseek/deepseek-v4.1-flash,SARANYA KOLA,SRINIVAS KOLA,14-125/30,25,Female,294,55,349,2.5852e-05,3.33,1
+106,stage2_all,2026-12-30 02:38:54,ok,deepseek/deepseek-v4.1-flash,CHAKRAVARTHI MADDIREDDI,SWAMIKAPU MADDIREDDI,"14-133/10, S5",55,Male,564,67,631,0.00011310000000000001,3.1,2
+107,stage2_all,2026-12-30 02:38:55,ok,deepseek/deepseek-v4.1-flash,DHARANI KUMAR SEELAM,SATISH BABU SEELAM,14-144,36,Male,270,51,321,5.841e-05,1.47,1
+108,stage2_all,2026-12-30 02:38:57,ok,deepseek/deepseek-v4.1-flash,ANNAPURNESWARI NADISETTY,VENKATA SATYANARAYANA NADISETTY,14-196/1C,63,Female,270,61,331,6.342e-05,1.42,1
+109,stage2_all,2026-12-30 02:38:59,ok,deepseek/deepseek-v4.1-flash,RAJESH NADISETTY,ROSHAN MAHAMMAD,14-196/1C,40,Male,285,52,337,0.0001479,2.12,1
+110,stage2_all,2026-12-30 02:39:02,ok,deepseek/deepseek-v4.1-flash,DINESH NADISETTY,Venkata Satyanarayana Nadisetty,14-196-1C,39,Male,564,63,627,0.00010592199999999999,3.17,2
+111,stage2_all,2026-12-30 02:39:04,ok,deepseek/deepseek-v4.1-flash,Vasavi Alekhya Vakacharla,V V V Satya Sai Vakacharla,14-315/1,29,Female,270,57,327,2.96544e-05,1.4,1
+112,stage2_all,2026-12-30 02:39:05,ok,deepseek/deepseek-v4.1-flash,moses zephaniah joy surla,paul gershome mani surla,17-31-17/2,23,Male,270,46,316,3.52152e-05,1.06,1
+113,stage2_all,2026-12-30 02:39:07,ok,deepseek/deepseek-v4.1-flash,SREE RANGANADHA RAO ADATRAO,NARAYANAMURTHY ADTRAO,64-11-12/2,65,Male,294,71,365,2.9692e-05,1.93,1
+114,stage2_all,2026-12-30 02:39:13,failed,deepseek/deepseek-v4.1-flash,,,,,,882,24,906,7.4132e-05,6.34,3
+115,stage2_all,2026-12-30 02:39:14,ok,deepseek/deepseek-v4.1-flash,VENKATA LAKSHMI PATTA,VENKATESWARLU,67-26-667,23,Female,270,43,313,3.41352e-05,1.24,1
+116,stage2_all,2026-12-30 02:39:16,ok,deepseek/deepseek-v4.1-flash,MITHRINADH NAIDU KOTTHURI,SURYA PRAKASHRAO KOTTHURI,104-9-280,29,Male,270,62,332,9.576e-05,1.83,1
+117,stage2_all,2026-12-30 02:39:18,ok,deepseek/deepseek-v4.1-flash,Sri harsha Satyam,Srikanth Satyam,115-3-43,27,Male,294,48,342,2.4172e-05,2.33,1
+118,stage2_all,2026-12-30 02:39:20,ok,deepseek/deepseek-v4.1-flash,CHAKRADHAR VELIGANDALA,RAVI VELIGANDALA,A BLOCK 2/4,33,Male,270,57,327,5.976e-05,1.52,1
+119,stage2_all,2026-12-30 02:39:22,ok,deepseek/deepseek-v4.1-flash,PRASANT KUMAR HOTA,KAILASH CHANDRA HOTA,B 2/5,48,Male,270,53,323,5.784e-05,2.04,1
+120,stage2_all,2026-12-30 02:39:24,ok,deepseek/deepseek-v4.1-flash,SIVAKAMA SUNDARI BANDARU,SOMANADHA SASTRY BANDARU,B3 SRI BALAJI ENCLAVE,67,Female,293,71,364,7.3026e-05,2.22,1
