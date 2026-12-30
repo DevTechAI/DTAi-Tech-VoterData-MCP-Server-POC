@@ -1,0 +1,4 @@
+Model,Voters per request,DPI,Voters in test,Requests,Retries,Reasoning off,Prompt tokens,Completion tokens,Total tokens,Tokens per voter,Cost USD,Cost per voter USD,Latency total s,elector_name correct,relative_name correct,house_number correct,age correct,gender correct,Full rows strict,Full rows lenient,Full strict %
+deepseek/deepseek-v4.1-flash,10,100,60,6,0,True,6090,3322,9412,157,0.00215,0.000036,28.8,60,57,58,60,60,55,56,92
+mistralai/mistral-small-3.2-24b-instruct,10,100,60,6,0,True,5250,4865,10115,169,0.00203,0.000034,112.1,56,52,53,60,60,43,47,72
+google/gemini-2.5-flash-lite,10,100,60,6,0,True,2184,4377,6561,109,0.00197,0.000033,41.4,59,52,59,60,60,51,52,85
